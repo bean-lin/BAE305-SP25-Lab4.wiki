@@ -39,6 +39,10 @@ _Objective: Learn to use Op Amps, its circuits, and applications._
 
 ## Section 1: Series Circuit
 
+Insert graph from excel file
+
+Link Excel file
+
 ## Section 2: Parallel Circuit
 
 # Discussion: 
