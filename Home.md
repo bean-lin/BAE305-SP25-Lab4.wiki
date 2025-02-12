@@ -84,7 +84,13 @@ _Note: Minimum amplitude from function generator is ~0.4V. This causes the maxim
 
 _Note: Function generator set to 100hz._
 
+### Part 1c
+
 ## Part 2: Op Amps and Frequency Response
+
+### Part 2a
+
+_Note: Used 67.3k measured resistor_
 
 # Discussion: 
 
