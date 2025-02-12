@@ -82,6 +82,8 @@ Link Excel file
 
 _Note: Minimum amplitude from function generator is ~0.4V. This causes the maximum gain to be lower than expected because the power rails do not have a big enough voltage difference. We added a 4.7k resistor between function generator and Vi to bring down our effective voltage input to ~0.24V._
 
+_Note: Function generator set to 100hz._
+
 ## Part 2: Op Amps and Frequency Response
 
 # Discussion: 
