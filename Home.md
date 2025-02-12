@@ -43,15 +43,22 @@ _Objective: Learn to use Op Amps, its circuits, and applications._
 
 | Expected (kΩ +- 5%) | Measured | In Tolerance? (Y/N) |
 | ---- | ---- | ---- |
-| 1 |  | Y |
-| 4.7 |  | Y |
-| 8.2 |  | Y |
-| 68 |  | Y |
-| 68 |  | Y |
-| 150 |  | Y |
-| 270 |  | Y |
-| 330 |  | Y |
-| 1500 |  | Y |
+| 1 | 0.990 | Y |
+| 4.7 | 4.667 | Y |
+| 8.2 | 8.13 | Y |
+| 68 | 67.0 | Y |
+| 68 | 67.3 | Y |
+| 150 | 148.4 | Y |
+| 270 | 268.4 | Y |
+| 330 | 333.5 | Y |
+| 1500 | 1510 | Y |
+
+### Capacitors
+
+| Expected (pF+- 5%) | Measured | In Tolerance? (Y/N) |
+| ---- | ---- | ---- |
+| 1 | 0.990 | Y |
+| 4.7 | 4.667 | Y |
 
 ## Section 1: Series Circuit
 
