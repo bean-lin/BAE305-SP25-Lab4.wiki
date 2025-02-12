@@ -57,7 +57,7 @@ _Are the LM741 op amps symmetric i.e. does the positive voltage performance equa
 
 ## Discussion Question 2:
 
-_Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain. _
+_Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain._
 
 # Conclusion: 
 
