@@ -57,7 +57,7 @@ _Objective: Learn to use Op Amps, its circuits, and applications._
 
 | Expected (nF+- 5%) | Measured | In Tolerance? (Y/N) |
 | ---- | ---- | ---- |
-| 1.30 | 0.990 | Y |
+| 1.00 | 1.30 | Y |
 | 100 | 106.5 | Y |
 
 ## Section 1: Series Circuit
