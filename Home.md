@@ -96,8 +96,6 @@ _Note: Used 67.3k measured resistor_
 
 _Note: Replaced the 22k with a 8.2k (measured as 8.13k) and 220k with a 150k (measured as 147.4)._
 
-_Note: Used trigger to line up waveforms._
-
 ### Part 2.3
 
 # Discussion: 
