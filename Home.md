@@ -55,10 +55,10 @@ _Objective: Learn to use Op Amps, its circuits, and applications._
 
 ### Capacitors
 
-| Expected (pF+- 5%) | Measured | In Tolerance? (Y/N) |
+| Expected (nF+- 5%) | Measured | In Tolerance? (Y/N) |
 | ---- | ---- | ---- |
-| 1 | 0.990 | Y |
-| 4.7 | 4.667 | Y |
+| 1.30 | 0.990 | Y |
+| 100 | 106.5 | Y |
 
 ## Section 1: Series Circuit
 
