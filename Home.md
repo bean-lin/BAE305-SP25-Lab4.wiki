@@ -66,13 +66,15 @@ To calculate actual gain for an inverting Op Amp, we will use the equation $A = 
 | 102 | 1.00 | 1.30 | N/A |
 | 104M | 100 (+-20%) | 106.5 | Y |
 
-## Section 1: Series Circuit
+## Part 1: Limits of Op Amps 
+
+_Note: The measured 67.3k resistor is Rf, the measured 67.0k resistor is Rin_
 
 Insert graph from excel file
 
 Link Excel file
 
-## Section 2: Parallel Circuit
+## Part 2: Op Amps and Frequency Response
 
 # Discussion: 
 
