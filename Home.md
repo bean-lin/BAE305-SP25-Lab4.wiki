@@ -68,6 +68,8 @@ To calculate actual gain for an inverting Op Amp, we will use the equation $A = 
 
 ## Part 1: Limits of Op Amps 
 
+### Part 1a
+
 _Note: The measured 67.3k resistor is_ $R_{f}$_, the measured 67.0k resistor is_ $R_{in}$_._
 
 _Note: Our Op Amp is **NOT** symmetrical, it is only symmetrical up to a point. This is reflected in the excel graph._
@@ -75,6 +77,10 @@ _Note: Our Op Amp is **NOT** symmetrical, it is only symmetrical up to a point. 
 Insert graph from excel file
 
 Link Excel file
+
+### Part 1b
+
+_Note: Minimum amplitude from function generator is ~0.4V. We added a 4.7k resistor between function generator and Vi to bring down our effective voltage input to ~0.24V._
 
 ## Part 2: Op Amps and Frequency Response
 
