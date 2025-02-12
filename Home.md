@@ -92,6 +92,8 @@ _Note: Function generator set to 100hz._
 
 _Note: Used 67.3k measured resistor_
 
+### Part 2b
+
 # Discussion: 
 
 ## Discussion Question 1a:
