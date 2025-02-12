@@ -68,7 +68,7 @@ To calculate actual gain for an inverting Op Amp, we will use the equation $A = 
 
 ## Part 1: Limits of Op Amps 
 
-### Part 1a
+### Part 1.1
 
 _Note: The measured 67.3k resistor is_ $R_{f}$_, the measured 67.0k resistor is_ $R_{in}$_._
 
@@ -78,21 +78,23 @@ Insert graph from excel file
 
 Link Excel file
 
-### Part 1b
+### Part 1.2
 
 _Note: Minimum amplitude from function generator is ~0.4V. This causes the maximum gain to be lower than expected because the power rails do not have a big enough voltage difference. We added a 4.7k resistor between function generator and Vi to bring down our effective voltage input to ~0.24V._
 
 _Note: Function generator set to 100hz._
 
-### Part 1c
+### Part 1.3
 
 ## Part 2: Op Amps and Frequency Response
 
-### Part 2a
+### Part 2.1
 
 _Note: Used 67.3k measured resistor_
 
-### Part 2b
+### Part 2.2
+
+### Part 2.3
 
 # Discussion: 
 
