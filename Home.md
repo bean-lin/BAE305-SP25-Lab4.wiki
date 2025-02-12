@@ -33,7 +33,13 @@ This lab will require the following equipment:
 
 _Objective: Learn to use Op Amps, its circuits, and applications._
 
+To calculate theoretical gain for an Op Amp, we will use the equation $A = \frac{R_1}{R_2}$ where R1 is the resistor bridging $V_{in}$ and $V_{out}$
+
+To calculate actual gain for an Op Amp, we will use the equation $A = \frac{V_{out}}{V_{in}}$
+
 ### Part 2: Op Amps and Frequency Response
+
+
 
 # Results:
 
