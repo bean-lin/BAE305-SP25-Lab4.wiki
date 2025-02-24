@@ -33,6 +33,8 @@ This lab will require the following equipment:
 
 _Objective: Learn to use Op Amps, its circuits, and applications._
 
+**Input boundaries:**
+
 Produce the following Inverting Op-Amp circuit as follows.
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%201.png)
@@ -45,7 +47,7 @@ To calculate actual gain for an inverting Op Amp, we will use the equation $A = 
 
 Using both the theoretical and actual gain, we can plot the two together and note different patterns in the op amp performance.
 
-**Alternating current input**
+**Alternating current input:**
 
 Next, we will look at how an op amp (which is DC) deals with a function generator (AC) input.
 
