@@ -135,9 +135,17 @@ We also see a false value as the input voltage is 0 but the output voltage is -0
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/391e821f228d684e3a44a2454acd3dceda11fc4e/Graph%20Part%201.1.png width=75%>
 </p>
 
+_Figure 1: Actual gain plotted against the theoretical gain._
+
 ### Part 1.2
 
+The next section of the experiment, we look at the gain limits for AC function generators through a DC op-amp. We can test the limits by comparing its viability in a lower gain application (~40) to a higher gain application (~
+
 _Note: Minimum amplitude from function generator is ~0.4V. This causes the maximum gain to be lower than expected because the power rails do not have a big enough voltage difference. We added a 4.7k resistor between function generator and Vi to bring down our effective voltage input to ~0.24V._
+
+Our expected gain for this circuit is $A_{Expected} = -\frac{333.5k}{8.13k} = -41.02$
+
+
 
 _Note: Function generator set to 100hz._
 
