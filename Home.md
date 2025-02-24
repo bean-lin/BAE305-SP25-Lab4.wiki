@@ -139,11 +139,13 @@ _Figure 1: Actual gain plotted against the theoretical gain._
 
 ### Part 1.2
 
-The next section of the experiment, we look at the gain limits for AC function generators through a DC op-amp. We can test the limits by comparing its viability in a lower gain application (~40) to a higher gain application (~
+The next sections of the experiment (1.2 and 1.3), we look at the gain limits for AC function generators through a DC op-amp. We can test the limits by comparing its viability in a lower gain application (approx. 40) to a higher gain application (approx. 1500)
 
 _Note: Minimum amplitude from function generator is ~0.4V. This causes the maximum gain to be lower than expected because the power rails do not have a big enough voltage difference. We added a 4.7k resistor between function generator and Vi to bring down our effective voltage input to ~0.24V._
 
 Our expected gain for this circuit is $A_{Expected} = -\frac{333.5k}{8.13k} = -41.02$
+
+Using our measured values for $A_{Actual} = \frac{V_{out}}{V_{in}}$, we see our actual gain for the circuit to be $A = \frac{19.4}{0.472} = 41.10$
 
 
 
