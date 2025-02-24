@@ -33,6 +33,10 @@ This lab will require the following equipment:
 
 _Objective: Learn to use Op Amps, its circuits, and applications._
 
+Produce the following Inverting Op-Amp circuit as follows.
+
+_Image 1: Inverting Op-Amp circuit from Lab 4 guidelines_
+
 To calculate theoretical gain for an inverting Op Amp, we will use the equation $A = - \frac{R_f}{R_1}$ where $R_f$ is the resistor bridging $V_{in}$ and $V_{out}$
 
 To calculate actual gain for an inverting Op Amp, we will use the equation $A = \frac{V_{out}}{V_{in}}$
