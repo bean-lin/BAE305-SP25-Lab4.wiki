@@ -121,7 +121,7 @@ For this section, we tested the accuracy and range of our op-amp.
 | 14   | -12.8| -1.0045      | -0.91429    |
 | 14.6 | -12.8| -1.0045      | -0.87671    |
 
-Example calculations: $A_{Expected} = -\frac{R_f}{R_1}; A_{Actual} = \frac{V_o}{V_in}$
+Example calculations: $A_{Expected} = -\frac{R_f}{R_1}; A_{Actual} = \frac{V_o}{V_{in}}$
 
 _Table 3: Voltage output response to voltage input._
 
