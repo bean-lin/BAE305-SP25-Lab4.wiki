@@ -101,6 +101,8 @@ _Image 3: Inverting Op Amp circuit with large gain and function generator from L
 
 ### Part 1.1
 
+S
+
 _Note: The measured 67.3k resistor is_ $R_{f}$_, the measured 67.0k resistor is_ $R_{in}$_._
 
 _Note: Our Op Amp is **NOT** symmetrical, it is only symmetrical up to a point. This is reflected in the excel graph._
