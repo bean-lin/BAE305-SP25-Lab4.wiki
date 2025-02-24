@@ -90,6 +90,8 @@ _Image 3: Inverting Op Amp circuit with large gain and function generator from L
 | 330 | 333.5 | Y |
 | 1500 | 1510 | Y |
 
+_Table 1: Measured resistor values._
+
 ### Capacitors
 
 | Code | Expected (nF) | Measured | In Tolerance? (Y/N) |
@@ -97,17 +99,37 @@ _Image 3: Inverting Op Amp circuit with large gain and function generator from L
 | 102 | 1.00 | 1.30 | N/A |
 | 104M | 100 (+-20%) | 106.5 | Y |
 
+_Table 2: Measured capacitor values._
+
 ## Part 1: Limits of Op Amps 
 
 ### Part 1.1
 
-S
+For this section, we tested the accuracy and range of our op-amp.
 
-_Note: The measured 67.3k resistor is_ $R_{f}$_, the measured 67.0k resistor is_ $R_{in}$_._
+| $V_i$ (V)  | $V_o$ (V) |
+|------|------|
+| -15  | 14.2 |
+| -14  | 13.8 |
+| -12  | 11.8 |
+| -8   | 7.8  |
+| -5   | 4.6  |
+| 0    | -0.4 |
+| 5    | -5.4 |
+| 8    | -8.4 |
+| 12   | -12.4|
+| 14   | -12.8|
+| 14.6 | -12.8|
 
-_Note: Our Op Amp is **NOT** symmetrical, it is only symmetrical up to a point. This is reflected in the excel graph._
+_Table 3: Voltage output response to voltage input._
 
-Insert graph from excel file
+These values are based on our inverting op-amp circuit. The 67.3k resistor is_ $R_{f}$_, the 67.0k resistor is_ $R_{in}$_._ in our actual circuit.
+
+We find that our Op Amp is **NOT** symmetrical, it is only symmetrical up to a point. This is reflected in the following excel graph.
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/64eae5779f5f4497d4b4027a60329f742b81112b/Part%201.1%20Excel%20Graph.png width=50%>
+</p>
 
 Link Excel file
 
