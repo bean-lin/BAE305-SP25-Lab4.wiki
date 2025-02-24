@@ -125,7 +125,7 @@ Example calculations: $A_{Expected} = -\frac{R_f}{R_1}; A_{Actual} = \frac{V_o}{
 
 _Table 3: Voltage output response to voltage input._
 
-These values are based on our inverting op-amp circuit. The 67.3k resistor is_ $R_{f}$_, the 67.0k resistor is_ $R_{in}$_._ in our actual circuit.
+These values are based on our inverting op-amp circuit. The 67.3k resistor is $R_{f}$, the 67.0k resistor is $R_{in}$. in our actual circuit.
 
 We find that our Op Amp is **NOT** symmetrical, it is only symmetrical up to a point. This is reflected in the following excel graph.
 
