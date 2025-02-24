@@ -131,8 +131,6 @@ We find that our Op Amp is **NOT** symmetrical, it is only symmetrical up to a p
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/64eae5779f5f4497d4b4027a60329f742b81112b/Part%201.1%20Excel%20Graph.png width=75%>
 </p>
 
-Link Excel file
-
 ### Part 1.2
 
 _Note: Minimum amplitude from function generator is ~0.4V. This causes the maximum gain to be lower than expected because the power rails do not have a big enough voltage difference. We added a 4.7k resistor between function generator and Vi to bring down our effective voltage input to ~0.24V._
