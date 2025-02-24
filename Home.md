@@ -62,7 +62,7 @@ _Image 2: Inverting Op Amp circuit with function generator from Lab 4._
 Finally, we will look at the limits of an op-amp when the theoretical gain is very large ($R_f$ >>> $R_1$). The only difference between this circuit and the last circuit is the new values for $R_f$ and $R_1$.
 
 <p align="center">
-  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%203.png width=75%>
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%203.png width=50%>
 </p>
 
 _Image 3: Inverting Op Amp circuit with large gain and function generator from Lab 4._
@@ -128,7 +128,7 @@ These values are based on our inverting op-amp circuit. The 67.3k resistor is_ $
 We find that our Op Amp is **NOT** symmetrical, it is only symmetrical up to a point. This is reflected in the following excel graph.
 
 <p align="center">
-  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/64eae5779f5f4497d4b4027a60329f742b81112b/Part%201.1%20Excel%20Graph.png width=50%>
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/64eae5779f5f4497d4b4027a60329f742b81112b/Part%201.1%20Excel%20Graph.png width=75%>
 </p>
 
 Link Excel file
