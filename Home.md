@@ -37,7 +37,9 @@ _Objective: Learn to use Op Amps, its circuits, and applications._
 
 Produce the following Inverting Op-Amp circuit as follows.
 
-![](https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%201.png)
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%201.png width=50%>
+</p>
 
 _Image 1: Inverting Op-Amp circuit from Lab 4._
 
