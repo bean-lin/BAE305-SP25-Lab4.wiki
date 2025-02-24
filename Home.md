@@ -54,14 +54,16 @@ Using both the theoretical and actual gain, we can plot the two together and not
 Next, we will look at how an op-amp (which is DC) deals with a function generator (AC) input. The we will change the circuit by raising the theoretical gain ($R_f$ > $R_1$) and adding a function generator in place of the potentiometer input. Refer to the following circuit diagram.
 
 <p align="center">
-  <img src[=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%201.png](https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%202.png) width=50%>
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%202.png width=50%>
 </p>
 
 _Image 2: Inverting Op Amp circuit with function generator from Lab 4._
 
 Finally, we will look at the limits of an op-amp when the theoretical gain is very large ($R_f$ >>> $R_1$). The only difference between this circuit and the last circuit is the new values for $R_f$ and $R_1$.
 
-![](https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%203.png)
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%203.png width=50%>
+</p>
 
 _Image 3: Inverting Op Amp circuit with large gain and function generator from Lab 4._
 
