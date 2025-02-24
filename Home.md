@@ -29,11 +29,11 @@ This lab will require the following equipment:
 
 •	A 1 kΩ trimmer potentiometer
 
+***
+
 ### Part 1: Limits of Op Amps
 
 _Objective: Learn to use Op Amps, its circuits, and applications._
-
-***
 
 Produce the following Inverting Op-Amp circuit as follows.
 
@@ -54,6 +54,8 @@ Next, we will look at how an op amp (which is DC) deals with a function generato
 ![](https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%202.png)
 
 _Image 2: Inverting Op Amp circuit with function generator from Lab 4._
+
+***
 
 ### Part 2: Op Amps and Frequency Response
 
