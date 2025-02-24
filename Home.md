@@ -45,7 +45,7 @@ To calculate actual gain for an inverting Op Amp, we will use the equation $A = 
 
 Using both the theoretical and actual gain, we can plot the two together and note different patterns in the op amp performance.
 
-
+**Alternating current input**
 
 Next, we will look at how an op amp (which is DC) deals with a function generator (AC) input.
 
