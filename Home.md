@@ -35,11 +35,19 @@ _Objective: Learn to use Op Amps, its circuits, and applications._
 
 Produce the following Inverting Op-Amp circuit as follows.
 
+![](https://github.com/bean-lin/BAE305-SP25-Lab4/blob/5462b73f10e0e2673a17168a0d039560bbd70ac7/Circuit%201.png)
+
 _Image 1: Inverting Op-Amp circuit from Lab 4 guidelines_
 
 To calculate theoretical gain for an inverting Op Amp, we will use the equation $A = - \frac{R_f}{R_1}$ where $R_f$ is the resistor bridging $V_{in}$ and $V_{out}$
 
 To calculate actual gain for an inverting Op Amp, we will use the equation $A = \frac{V_{out}}{V_{in}}$
+
+Using both the theoretical and actual gain, we can plot the two together and note different patterns in the op amp performance.
+
+
+
+Next, we will look at how an op amp (which is DC) deals with a function generator (AC) input.
 
 ### Part 2: Op Amps and Frequency Response
 
