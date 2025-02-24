@@ -72,7 +72,6 @@ _Image 3: Inverting Op Amp circuit with large gain and function generator from L
 ### Part 2: Op Amps and Frequency Response
 
 
-
 # Results:
 
 ## Equipment Pre-check
