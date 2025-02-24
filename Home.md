@@ -129,6 +129,8 @@ These values are based on our inverting op-amp circuit. The 67.3k resistor is $R
 
 We find that our Op Amp is **NOT** symmetrical, it is only symmetrical up to a point. This is reflected in the data points where the largest $V_{in}$ values do not produce linear $V_{out}$ values (where the lower voltages are capped at -12.8).
 
+We also see a false value as the input voltage is 0 but the output voltage is -0.4. This seems to be an offset value from our measurements.
+
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/391e821f228d684e3a44a2454acd3dceda11fc4e/Graph%20Part%201.1.png width=75%>
 </p>
