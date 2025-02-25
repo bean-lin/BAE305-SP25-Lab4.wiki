@@ -161,7 +161,7 @@ We can see that the voltage gain is limited severely, as the actual gain is only
 
 ## Part 2: Op Amps and Frequency Response
 
-### Part 2.1
+### Part 2.1: Voltage Follower
 
 As seen in the pictures below, the output of the voltage follower circuit matched the voltage of the input exactly at low frequencies but deviated at high frequencies. The discrepancy between the input and the output became noticeable at approximately 12.5 kHz. 
 
@@ -172,21 +172,22 @@ _Note: Used 67.3k measured resistor_
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%20100%20Hz.jpg width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the voltage follower circuit at 111 Hz._
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%2010%20kHz%202.jpg width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the voltage follower circuit at 10 kHz._
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%2020%20kHz.jpg width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the voltage follower circuit at 20 kHz. The voltage output deviates significantly from the input, resembling a triangle wave more than a sine wave._
 
-### Part 2.2
+
+### Part 2.2: Integrating Op-Amp
 
 The behavior of the integrating op-amp circuit across various waveforms is recorded in the photographs below.
 
@@ -197,27 +198,30 @@ _Note: Replaced the 22k with a 8.2k (measured as 8.13k) and 220k with a 150k (me
   <img src= width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the integrating op-amp circuit with a [    ] wave input._
 
 <p align="center">
   <img src= width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the integrating op-amp circuit with a [    ] wave input._
+
 
 <p align="center">
   <img src= width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the integrating op-amp circuit with a [    ] wave input._
+
 
 <p align="center">
   <img src= width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the integrating op-amp circuit with a [    ] wave input._
 
-### Part 2.3
+
+### Part 2.3: Differentiating Op-Amp
 
 The behavior of the differentiating op-amp circuit across various waveforms is recorded in the photographs below.
 
@@ -225,25 +229,29 @@ The behavior of the differentiating op-amp circuit across various waveforms is r
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%20Sine.jpg width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the differentiating op-amp circuit with a 10 kHz sine wave input._
+
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%202.3%202V%20P2P.jpg width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the differentiating op-amp circuit with a 2 kHz 2V peak-to-peak sine wave input._
+
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%20Square.jpg width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the differentiating op-amp circuit with a square wave input._
+
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%20Triangular.jpg width=75%>
 </p>
 
-_Figure :_
+_Figure : Oscilloscope output for the differentiating op-amp circuit with a triangle wave input._
+
 
 # Discussion: 
 
@@ -272,6 +280,8 @@ The LM741 op-amp was not perfectly symmetric between the positive and negative v
 ## Discussion Question 2:
 
 _Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain._
+
+The integrating and differentiating circuits performed the mathematical operations that were expected of them. For the integrating op-amp circuit it was seen that [     ]. For the differentiating op-amp circuit it was observed that the sine wave output became offset by a quarter of the period (or put another way, it output the cosine function), the square wave (after stabilizing) output a flat zero volts, and the triangle wave (after stabilizing) output a square wave of matching the sign of the triangle wave's slope. Before stabilizing, both the square and triangle waves displayed a sharp spike that overshot then oscillated around the anticipated value while dampening. This non-ideal behavior comes from the fact that the sharp corners of the input square or triangle wave forms are non-differentiable and would require the output graph to match the discontinuity with a point of infinite slope. This, of course, is not possible for the real structure of the capacitor in the op-amp to match.
 
 # Conclusion: 
 
