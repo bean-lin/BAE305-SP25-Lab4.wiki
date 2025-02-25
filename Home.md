@@ -251,6 +251,12 @@ _Figure :_
 
 _Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain._
 
+The first circuit (part 1.1) produces similar theoretical and actual gain values. They remain within a few percent difference until the extreme negative or positive inputs. Once it reaches this point, it more clearly deviates. It also deviates at a lower absolute voltage on the positive input/negative output side, showing asymmetrical outputs from the op-amp.
+
+The second circuit's (part 1.2) gain was expected to be 41.02 and measured as 41.10. This shows a 3% deviation which is very close to what is expected. It is around the same amount of deviation as less extreme values from part 1.1.
+
+The third circuit's (part 1.3) actual gain was extremely inaccurate compared to the expected gain. We observed a  gain of 36.36 when we expected 1525.25 gain. This is probably due to the power supplied through the power rail. Since the voltage differential input into the op-amp is only 30V peak to peak, the op-amp cannot output more than 30V peak to peak. This is observed as our maximum voltage differential was measured as 27.2. This limits our gain because $V_{out}$ is unable to be larger than 30V. Overall, the op-amp works close to ideally with only a few % of error at lower gain/input voltages. These inaccuracies are amplified as bigger gain values, and as power rail limits are reached.
+
 ## Discussion Question 1b:
 
 _Comment on the limits of op-amp circuits with respect to maximum output voltage._
