@@ -90,9 +90,9 @@ Next, construct the integrating op amp circuit shown below.
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Circuit%205.png width=50%>
 </p>
 
-Record the oscilloscope output (via photo or sketch) for sine, square, and triangle wave inputs, each of which should be set to 4 kHz and 1 V peak-to-peak amplitude. 
-
 _Image 5: Integrating op-amp circuit diagram retrieved from Lab 4 Manual._
+
+Record the oscilloscope output (via photo or sketch) for sine, square, and triangle wave inputs, each of which should be set to 4 kHz and 1 V peak-to-peak amplitude. 
 
 After recording the output at these values, modify the frequency and amplitude of the function generator and observe the behavior of each graph. Note where the behavior of the integrating op-amp changes and predict what may be preventing the circuit from behaving in an ideal manner.
 
@@ -112,7 +112,7 @@ Similar to what was done for the integrating op-amp, record the oscilloscope out
 
 # Results:
 
-## Equipment Pre-check
+## Equipment Pre-Check
 
 ### Resistors
 
@@ -141,7 +141,7 @@ _Table 2: Measured capacitor values._
 
 ## Part 1: Limits of Op Amps 
 
-### Part 1.1
+### Part 1.1: Unity Gain Inverting Op-Amp
 
 For this section, we tested the accuracy and range of our inverting op-amp.
 
@@ -177,7 +177,7 @@ We also observed the input voltage at 0 with an output voltage at -0.4. This see
 
 _Figure 1: Actual gain plotted against the theoretical gain._
 
-### Part 1.2
+### Part 1.2: Moderate Gain Inverting Op-Amp
 
 The next sections of the experiment (1.2 and 1.3), we look at the gain limits for AC function generators through a DC op-amp. We can test the limits by comparing its viability in a lower gain application (approx. 40) to a higher gain application (approx. 1500)
 
@@ -189,7 +189,7 @@ Using our measured values for $A_{Actual} = \frac{V_{out}}{V_{in}}$, we see our 
 
 This shows the gain within 3% difference.
 
-### Part 1.3
+### Part 1.3: High Gain Inverting Op-Amp
 
 This part uses the same general circuit as part 1.2, except we switch $R_f$ to a 1500k resistor (measuring at 1510k) instead of 330k, and we also swap $R_1$ to a 1k resistor (measured 0.990k) for the 8.2k resistor.
 
