@@ -7,6 +7,7 @@
 
 # Lab Summary
 
+This lab is designed to explore different uses of op-amps by highlighting areas where it performs well and where it is limited. There are several different circuit configurations to generate data on performance (inverting, integrating, and differentiating configurations). In the lab, we will perform theoretical calculations to predict outcomes, and compare them to the actual measured outcomes.
 
 # Methods/Tests: 
 
