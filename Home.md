@@ -7,11 +7,12 @@
 
 # Lab Summary
 
-This lab is designed to explore different uses of op-amps by highlighting areas where it performs well and where the op-amp's function is limited. There are several different circuit configurations to generate data on performance (inverting, voltage following, integrating, and differentiating configurations). In the lab, we will perform theoretical calculations to predict outcomes and compare them to the actual measured outcomes. 
+This lab is designed to explore different uses of op-amps by highlighting areas where it performs well and where the op-amp's function is limited. There are several different circuit configurations to generate data on performance (inverting, voltage following, integrating, and differentiating configurations). In the lab, we will perform theoretical calculations to predict outcomes and compare them to the actual measured outcomes. It was found that the behavior of the LM741 op-amp generally aligned with the expected outcomes but had output beyond certain voltage and frequency ranges specific to each circuit configuration.
 
 # Methods/Tests: 
 
 This lab will require the following equipment:
+
 •	A Bread Board
 
 •	Two DC Power supplies
