@@ -121,15 +121,17 @@ For this section, we tested the accuracy and range of our op-amp.
 | 14   | -12.8| -1.0045      | -0.91429    |
 | 14.6 | -12.8| -1.0045      | -0.87671    |
 
+_Note: The N/A value for actual gain is listed because we cannot divide by 0._
+
 Example calculations: $A_{Expected} = -\frac{R_f}{R_1}; A_{Actual} = \frac{V_o}{V_{in}}$
 
 _Table 3: Voltage output response to voltage input._
 
-These values are based on our inverting op-amp circuit. The 67.3k resistor is $R_{f}$, the 67.0k resistor is $R_{in}$. in our actual circuit.
+These values are based on our inverting op-amp circuit. The 67.3k resistor is $R_{f}$, the 67.0k resistor is $R_{in}$ in the produced circuit.
 
-We find that our Op Amp is **NOT** symmetrical, it is only symmetrical up to a point. This is reflected in the data points where the largest $V_{in}$ values do not produce linear $V_{out}$ values (where the lower voltages are capped at -12.8).
+We find that our Op Amp is **NOT** symmetrical, it is only symmetrical until reaching maximum output saturation. The maximum output saturation also appears sooner in the negative output than in the positive output. This is reflected in the data points where the largest $V_{in}$ values do not produce linear $V_{out}$ values (where the lower voltages are capped at -12.8 and maximum is capped at 14.2).
 
-We also see a false value as the input voltage is 0 but the output voltage is -0.4. This seems to be an offset value from our measurements.
+We also observed the input voltage at 0 with an output voltage at -0.4. This seems to be an offset value from the op-amp or measuring devices.
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/391e821f228d684e3a44a2454acd3dceda11fc4e/Graph%20Part%201.1.png width=75%>
@@ -155,7 +157,7 @@ This part uses the same general circuit as part 1.2, except we switch $R_f$ to a
 
 This gives us an expected gain of $A_{Expected} = \frac{1510}{0.990} = 1525.25$. While this gain is very large, the actual gain that was experienced is $A = \frac{27.2}{0.748} = 36.36$. This is based on peak to peak voltage differentials.
 
-We can see that the voltage gain is limited severely, as the actual gain is only 2.4% of the expected value. This is likely due to the input voltage rails on the op-amp. Since we were only putting in 30V of difference to the op-amp, it limits the amount of voltage difference possible in the output.
+We can see that the voltage gain is limited severely, as the actual gain is only 2.4% of the expected value. This is likely due to the input voltage rails on the op-amp. Since we were only putting in 30V of difference to the op-amp, it limits the amount of voltage difference possible in the output because it is not available in the power rails.
 
 ## Part 2: Op Amps and Frequency Response
 
