@@ -71,6 +71,44 @@ _Image 3: Inverting Op Amp circuit with large gain and function generator from L
 
 ### Part 2: Op Amps and Frequency Response
 
+The first circuit we will construct for part 2 is a voltage follower circuit, diagram pictured below. 
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Circuit%204.png width=50%>
+</p>
+
+_Image 4: Voltage follower circuit diagram retrieved from the Lab 4 Manual._
+
+Start by setting the function generator to a 1 kHz, 1 V amplitude sine wave. The output of the voltage follower circuit should match the input exactly at low frequencies. Verify this behavior by modifying the frequency. Note the frequency where the input and output voltages begin to diverge from one another and what the behavior of the becomes as the frequency is increased above this point.   
+
+
+***
+
+Next, construct the integrating op amp circuit shown below.
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Circuit%205.png width=50%>
+</p>
+
+Record the oscilloscope output (via photo or sketch) for sine, square, and triangle wave inputs, each of which should be set to 4 kHz and 1 V peak-to-peak amplitude. 
+
+_Image 5: Integrating op-amp circuit diagram retrieved from Lab 4 Manual._
+
+After recording the output at these values, modify the frequency and amplitude of the function generator and observe the behavior of each graph. Note where the behavior of the integrating op-amp changes and predict what may be preventing the circuit from behaving in an ideal manner.
+
+
+***
+
+The last circuit we will construct is a differentiating op-amp circuit, as seen in the circuit diagram below. 
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Circuit%206.png width=50%>
+</p>
+
+_Image 6: Differentiating op-amp circuit diagram retrieved from Lab 4 Manual._
+
+Similar to what was done for the integrating op-amp, record the oscilloscope output for a sine, square, and triangle wave set at 1 kHz, 2 V peak-to-peak amplitude. Adjust the frequency and amplitude and note where the behavior of the circuit begins to differ.
+
 
 # Results:
 
@@ -105,7 +143,7 @@ _Table 2: Measured capacitor values._
 
 ### Part 1.1
 
-For this section, we tested the accuracy and range of our op-amp.
+For this section, we tested the accuracy and range of our inverting op-amp.
 
 | Vi   | Vo   | Expected Gain | Actual Gain |
 |------|------|--------------|-------------|
@@ -193,6 +231,7 @@ The behavior of the integrating op-amp circuit across various waveforms is recor
 
 _Note: Replaced the 22k with a 8.2k (measured as 8.13k) and 220k with a 150k (measured as 147.4)._
 
+_Note: We misinterpreted the lab manual and did not take all of our photos at 4 kHz and 1 V peak-to-peak (we did, however, separately record sine waves at 4 kHz frequency and 1 V p2p amplitude, omitted due to redundancy with the sine wave below). Some graphs may appear different than intended since our function generator was set at a frequency lower than 4 kHz._
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.2%20Integrating%20Op-Amp%201kHz.jpg width=75%>
@@ -276,7 +315,7 @@ _Did the integrating and differentiating circuits perform the mathematical opera
 
 The integrating and differentiating circuits generally performed the mathematical operations that were expected of them. 
 
-For the integrating op-amp circuit, it was seen that the output for a sine wave approximated an inverted cosine wave, the square wave output a triangle wave (before saturating and leveling off), and the triangle wave output resembled a smoothed out (albeit one that is somewhat compressed). With the exception of the square wave, this aligns with the expected behavior of an integrating function. The abnormal behavior of the square wave can be explained as a limitation of the capacitor used; the capacitor can only store a finite amount of charge. This explanation aligns with how the square wave output does not oscillate or otherwise behave noisily, it simply flattens out. In a sense, this can be likened to the circuit having a limited amount of "memory," as one would describe a computer with limited processing power. 
+For the integrating op-amp circuit, it was seen that the output for a sine wave approximated an inverted cosine wave, the square wave output a triangle wave (before saturating and leveling off), and the triangle wave output resembled a smoothed out (albeit one that is somewhat compressed). With the exception of the square wave, this aligns with the expected behavior of an integrating function. The abnormal behavior of the square wave can be explained as a limitation of the capacitor used; the capacitor can only store a finite amount of charge. This explanation aligns with how the square wave output does not oscillate or otherwise behave noisily, it simply flattens out. In a sense, this can be likened to the circuit having a limited amount of "memory," as one would describe a computer with limited processing power. This behavior would be obscured at higher frequencies, as the input voltage would flip signs before the capacitor fully saturated, preventing the output from reaching a plateau.
 
 For the differentiating op-amp circuit, it was observed that the sine wave output became offset by a quarter of the period (or put another way, it output the cosine function), the square wave (after stabilizing) output a flat zero volts, and the triangle wave (after stabilizing) output a square wave of matching the sign of the triangle wave's slope. Before stabilizing, both the square and triangle waves displayed a sharp spike that overshot then oscillated around the anticipated value while dampening. This non-ideal behavior comes from the fact that the sharp corners of the input square or triangle wave forms are non-differentiable and would require the output graph to match the discontinuity with a point of infinite slope. This, of course, is not possible for the real structure of the capacitor in the op-amp to match.
 
