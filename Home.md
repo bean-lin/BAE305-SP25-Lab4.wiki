@@ -319,5 +319,7 @@ For the integrating op-amp circuit, it was seen that the output for a sine wave 
 
 For the differentiating op-amp circuit, it was observed that the sine wave output became offset by a quarter of the period (or put another way, it output the cosine function), the square wave (after stabilizing) output a flat zero volts, and the triangle wave (after stabilizing) output a square wave of matching the sign of the triangle wave's slope. Before stabilizing, both the square and triangle waves displayed a sharp spike that overshot then oscillated around the anticipated value while dampening. This non-ideal behavior comes from the fact that the sharp corners of the input square or triangle wave forms are non-differentiable and would require the output graph to match the discontinuity with a point of infinite slope. This, of course, is not possible for the real structure of the capacitor in the op-amp to match.
 
-# Conclusion: 
+# Conclusion:
+
+This lab helped our group successfully demonstrate functional uses and limitations of op-amps by testing multiple circuits. These experiments highlighted drawbacks with voltage supply, asymmetry in voltage supply, and interactions with capacitors and waveforms. Some key findings from our group are that the op-amp works accurately at low gain but deviates at high gain, the LM741 is asymmetrical in voltage output, the voltage follower works well in low frequencies, and the integrating and differentiating op-amp circuits behave nonideally because of waveforms. Overall, the experiments helped our group understand real-world applications of op-amps while highlighting aspects where it performs well and where limitations arise.
 
