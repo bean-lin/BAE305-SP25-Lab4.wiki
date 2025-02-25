@@ -153,7 +153,7 @@ This shows the gain within 3% difference.
 
 ### Part 1.3
 
-This part uses the same general circuit as part 1.2, except we switch $R_f$ to a 1500k resistor (measuring at 1510k)instead of 330k, and we also swap $R_1$ to a 1k resistor (measured 0.990k) for the 8.2k resistor.
+This part uses the same general circuit as part 1.2, except we switch $R_f$ to a 1500k resistor (measuring at 1510k) instead of 330k, and we also swap $R_1$ to a 1k resistor (measured 0.990k) for the 8.2k resistor.
 
 This gives us an expected gain of $A_{Expected} = \frac{1510}{0.990} = 1525.25$. While this gain is very large, the actual gain that was experienced is $A = \frac{27.2}{0.748} = 36.36$. This is based on peak to peak voltage differentials.
 
