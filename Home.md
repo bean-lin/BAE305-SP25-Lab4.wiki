@@ -155,14 +155,87 @@ This shows the gain within 3% difference.
 
 ### Part 2.1
 
+As seen in the pictures below, the output of the voltage follower circuit matched the voltage of the input exactly at low frequencies but deviated at high frequencies. The discrepancy between the input and the output became noticeable at approximately 12.5 kHz. 
+
 _Note: Used 67.3k measured resistor_
+
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%20100%20Hz.jpg width=75%>
+</p>
+
+_Figure :_
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%2010%20kHz%202.jpg width=75%>
+</p>
+
+_Figure :_
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%2020%20kHz.jpg width=50%>
+</p>
+
+_Figure :_
 
 ### Part 2.2
 
+The behavior of the integrating op-amp circuit across various waveforms is recorded in the photographs below.
+
 _Note: Replaced the 22k with a 8.2k (measured as 8.13k) and 220k with a 150k (measured as 147.4)._
+
+
+<p align="center">
+  <img src= width=75%>
+</p>
+
+_Figure :_
+
+<p align="center">
+  <img src= width=75%>
+</p>
+
+_Figure :_
+
+<p align="center">
+  <img src= width=75%>
+</p>
+
+_Figure :_
+
+<p align="center">
+  <img src= width=75%>
+</p>
+
+_Figure :_
 
 ### Part 2.3
 
+The behavior of the differentiating op-amp circuit across various waveforms is recorded in the photographs below.
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%20Sine.jpg width=75%>
+</p>
+
+_Figure :_
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%202.3%202V%20P2P.jpg width=75%>
+</p>
+
+_Figure :_
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%20Square.jpg width=75%>
+</p>
+
+_Figure :_
+
+<p align="center">
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%20Triangular.jpg width=75%>
+</p>
+
+_Figure :_
 # Discussion: 
 
 ## Discussion Question 1a:
