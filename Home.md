@@ -151,6 +151,12 @@ This shows the gain within 3% difference.
 
 ### Part 1.3
 
+This part uses the same general circuit as part 1.2, except we switch $R_f$ to a 1500k resistor (measuring at 1510k)instead of 330k, and we also swap $R_1$ to a 1k resistor (measured 0.990k) for the 8.2k resistor.
+
+This gives us an expected gain of $A_{Expected} = \frac{1510}{0.990} = 1525.25$. While this gain is very large, the actual gain that was experienced is $A = \frac{27.2}{0.748} = 36.36$. This is based on peak to peak voltage differentials.
+
+We can see that the voltage gain is limited severely, as the actual gain is only 2.4% of the expected value. This is likely due to the input voltage rails on the op-amp. Since we were only putting in 30V of difference to the op-amp, it limits the amount of voltage difference possible in the output.
+
 ## Part 2: Op Amps and Frequency Response
 
 ### Part 2.1
