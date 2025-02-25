@@ -173,7 +173,7 @@ _Figure :_
 _Figure :_
 
 <p align="center">
-  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%2020%20kHz.jpg width=50%>
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%2020%20kHz.jpg width=75%>
 </p>
 
 _Figure :_
@@ -236,6 +236,7 @@ _Figure :_
 </p>
 
 _Figure :_
+
 # Discussion: 
 
 ## Discussion Question 1a:
