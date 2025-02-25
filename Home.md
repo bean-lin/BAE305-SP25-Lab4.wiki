@@ -210,19 +210,19 @@ _Note: Used 67.3k measured resistor_
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%20100%20Hz.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the voltage follower circuit at 111 Hz._
+_Figure 2: Oscilloscope output for the voltage follower circuit at 111 Hz._
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%2010%20kHz%202.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the voltage follower circuit at 10 kHz._
+_Figure 3: Oscilloscope output for the voltage follower circuit at 10 kHz._
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.1%20Voltage%20Follower%2020%20kHz.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the voltage follower circuit at 20 kHz. The voltage output deviates significantly from the input, resembling a triangle wave more than a sine wave._
+_Figure 4: Oscilloscope output for the voltage follower circuit at 20 kHz. The voltage output deviates significantly from the input, resembling a triangle wave more than a sine wave._
 
 
 ### Part 2.2: Integrating Op-Amp
@@ -237,20 +237,20 @@ _Note: We misinterpreted the lab manual and did not take all of our photos at 4 
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.2%20Integrating%20Op-Amp%201kHz.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the integrating op-amp circuit with a 2V peak-to-peak sine wave input._
+_Figure 5: Oscilloscope output for the integrating op-amp circuit with a 2V peak-to-peak sine wave input._
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.2%20Integrating%20Op-Amp%20Square.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the integrating op-amp circuit with a square wave input._
+_Figure 6: Oscilloscope output for the integrating op-amp circuit with a square wave input._
 
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.2%20Integrating%20Op-Amp%20Triangle.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the integrating op-amp circuit with a triangle wave input._
+_Figure 7: Oscilloscope output for the integrating op-amp circuit with a triangle wave input._
 
 
 ### Part 2.3: Differentiating Op-Amp
@@ -261,28 +261,28 @@ The behavior of the differentiating op-amp circuit across various waveforms is r
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%20Sine.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the differentiating op-amp circuit with a 10 kHz sine wave input._
+_Figure 8: Oscilloscope output for the differentiating op-amp circuit with a 10 kHz sine wave input._
 
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%202.3%202V%20P2P.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the differentiating op-amp circuit with a 2 kHz 2V peak-to-peak sine wave input._
+_Figure 9: Oscilloscope output for the differentiating op-amp circuit with a 2 kHz 2V peak-to-peak sine wave input._
 
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%20Square.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the differentiating op-amp circuit with a square wave input._
+_Figure 10: Oscilloscope output for the differentiating op-amp circuit with a square wave input._
 
 
 <p align="center">
   <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.3%20Differentiating%20Op-Amp%20Triangular.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the differentiating op-amp circuit with a triangle wave input._
+_Figure 11: Oscilloscope output for the differentiating op-amp circuit with a triangle wave input._
 
 
 # Discussion: 
