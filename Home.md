@@ -195,30 +195,23 @@ _Note: Replaced the 22k with a 8.2k (measured as 8.13k) and 220k with a 150k (me
 
 
 <p align="center">
-  <img src= width=75%>
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.2%20Integrating%20Op-Amp%201kHz.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the integrating op-amp circuit with a [    ] wave input._
+_Figure : Oscilloscope output for the integrating op-amp circuit with a 2V peak-to-peak sine wave input._
 
 <p align="center">
-  <img src= width=75%>
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.2%20Integrating%20Op-Amp%20Square.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the integrating op-amp circuit with a [    ] wave input._
-
-
-<p align="center">
-  <img src= width=75%>
-</p>
-
-_Figure : Oscilloscope output for the integrating op-amp circuit with a [    ] wave input._
+_Figure : Oscilloscope output for the integrating op-amp circuit with a square wave input._
 
 
 <p align="center">
-  <img src= width=75%>
+  <img src=https://github.com/bean-lin/BAE305-SP25-Lab4/blob/main/Lab%204%202.2%20Integrating%20Op-Amp%20Triangle.jpg width=75%>
 </p>
 
-_Figure : Oscilloscope output for the integrating op-amp circuit with a [    ] wave input._
+_Figure : Oscilloscope output for the integrating op-amp circuit with a triangle wave input._
 
 
 ### Part 2.3: Differentiating Op-Amp
@@ -281,7 +274,11 @@ The LM741 op-amp was not perfectly symmetric between the positive and negative v
 
 _Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain._
 
-The integrating and differentiating circuits performed the mathematical operations that were expected of them. For the integrating op-amp circuit it was seen that [     ]. For the differentiating op-amp circuit it was observed that the sine wave output became offset by a quarter of the period (or put another way, it output the cosine function), the square wave (after stabilizing) output a flat zero volts, and the triangle wave (after stabilizing) output a square wave of matching the sign of the triangle wave's slope. Before stabilizing, both the square and triangle waves displayed a sharp spike that overshot then oscillated around the anticipated value while dampening. This non-ideal behavior comes from the fact that the sharp corners of the input square or triangle wave forms are non-differentiable and would require the output graph to match the discontinuity with a point of infinite slope. This, of course, is not possible for the real structure of the capacitor in the op-amp to match.
+The integrating and differentiating circuits generally performed the mathematical operations that were expected of them. 
+
+For the integrating op-amp circuit, it was seen that the output for a sine wave approximated an inverted cosine wave, the square wave output a triangle wave (before saturating and leveling off), and the triangle wave output resembled a smoothed out (albeit one that is somewhat compressed). With the exception of the square wave, this aligns with the expected behavior of an integrating function. The abnormal behavior of the square wave can be explained as a limitation of the capacitor used; the capacitor can only store a finite amount of charge. This explanation aligns with how the square wave output does not oscillate or otherwise behave noisily, it simply flattens out. In a sense, this can be likened to the circuit having a limited amount of "memory," as one would describe a computer with limited processing power. 
+
+For the differentiating op-amp circuit, it was observed that the sine wave output became offset by a quarter of the period (or put another way, it output the cosine function), the square wave (after stabilizing) output a flat zero volts, and the triangle wave (after stabilizing) output a square wave of matching the sign of the triangle wave's slope. Before stabilizing, both the square and triangle waves displayed a sharp spike that overshot then oscillated around the anticipated value while dampening. This non-ideal behavior comes from the fact that the sharp corners of the input square or triangle wave forms are non-differentiable and would require the output graph to match the discontinuity with a point of infinite slope. This, of course, is not possible for the real structure of the capacitor in the op-amp to match.
 
 # Conclusion: 
 
